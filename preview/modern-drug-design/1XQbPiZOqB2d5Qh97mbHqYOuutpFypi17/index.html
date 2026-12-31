@@ -28,6 +28,27 @@
         if (['midnight', 'oled', 'light', 'sepia'].indexOf(t) !== -1) document.documentElement.dataset.theme = t
       } catch (e) {}
     </script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebApplication",
+        "name": "2AM Notes Pro",
+        "url": "https://ritesh-dhekane.github.io/2am-notes-pro/",
+        "description": "Study notes and syllabus browser for Savitribai Phule Pune University students.",
+        "applicationCategory": "EducationalApplication",
+        "operatingSystem": "Web",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "INR"
+        },
+        "author": {
+          "@type": "Person",
+          "name": "Ritesh Dhekane",
+          "url": "https://ritesh-dhekane.github.io/"
+        }
+      }
+    </script>
     <script type="module" crossorigin src="/2am-notes-pro/assets/index-EYkmcJ0U.js"></script>
     <link rel="modulepreload" crossorigin href="/2am-notes-pro/assets/rolldown-runtime-Dd_uD5pT.js">
     <link rel="modulepreload" crossorigin href="/2am-notes-pro/assets/analytics-C5izSDY9.js">
@@ -58,6 +79,18 @@
     <link rel="stylesheet" crossorigin href="/2am-notes-pro/assets/index-CpUENcHh.css">
   </head>
   <body>
-    <div id="root"></div>
+    <noscript>
+      <h1>2AM Notes Pro</h1>
+      <p>2AM Notes Pro is a study-notes site for students of Savitribai Phule Pune University, including MCA, BCA and MBA. It is an independent project, not an official university site.</p>
+      <ul>
+        <li>Browse and search university syllabi by course</li>
+        <li>Unit-wise notes, expected questions and MCQs, added course by course</li>
+        <li>Read-aloud, search, bookmarks and four themes</li>
+        <li>Can be installed on a phone</li>
+      </ul>
+      <p>It is free. Syllabus browsing and Unit 1 notes need no sign-in. Downloading a syllabus and opening the other notes need a Google sign-in.</p>
+      <p>Built by <a href="https://ritesh-dhekane.github.io/">Ritesh Dhekane</a>, a full-stack developer in Pune.</p>
+    </noscript>
+    <div id="root"></div>
   </body>
 </html>
